@@ -1,0 +1,10 @@
+customer_id,error_type,actual_churn,predicted_churn,churn_probability,recency_days,frequency_180d,monetary_180d,return_rate_180d,ticket_count_90d,sessions_30d,last_visit_days_ago,interpretation
+CUST01246,false_positive,0,1,0.9352010535863701,262,0,0.0,0.0,0,1,60,stale last purchase; low recent app/web activity
+CUST01325,false_positive,0,1,0.9244879790393409,186,0,0.0,0.0,0,1,43,stale last purchase; low recent app/web activity
+CUST01411,false_positive,0,1,0.8661575548267922,183,0,0.0,0.0,0,0,51,stale last purchase; low recent app/web activity
+CUST01370,false_positive,0,1,0.8636621770533869,161,2,1246.04,0.0,0,2,35,stale last purchase; low recent app/web activity
+CUST00437,false_positive,0,1,0.8608312007656055,151,1,729.22,0.0,0,0,33,stale last purchase; low recent app/web activity
+CUST00184,false_negative,1,0,0.1118419745222848,14,3,2456.91,0.0,0,6,6,valuable recent customer
+CUST01990,false_negative,1,0,0.14091742007309993,59,4,3877.77,0.0,0,11,7,cart abandonment; valuable recent customer
+CUST02072,false_negative,1,0,0.19161131851004154,35,7,4340.19,0.0,0,4,1,valuable recent customer
+CUST01617,false_negative,1,0,0.21881642734375784,71,2,1632.85,0.0,1,9,6,recent support friction; cart abandonment

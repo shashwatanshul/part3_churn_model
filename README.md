@@ -30,3 +30,10 @@ jupyter nbconvert --to notebook --execute churn_model.ipynb --inplace
 
 ## Leakage prevention
 The model excludes `customer_id`, `snapshot_date`, `churn_next_60d`, and `split` from features. It uses the provided split column and the pre-built modeling snapshot whose features are defined as of snapshot date.
+
+## Developer Information
+
+- **Developer:** Shashwat Singh
+- **Student Code:** IITP_AIML_2506887
+- **Email:** shashwatanshul@gmail.com
+
