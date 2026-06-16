@@ -3,6 +3,25 @@
 ## Goal
 Train a churn prediction model for the next 60 days, evaluate it with proper churn metrics, justify a threshold, analyze errors, and create a model card.
 
+## Project Structure
+
+```text
+part3_churn_model/
+├── data/                    # Raw capstone datasets & data dictionary
+├── outputs/
+│   ├── figures/             # Feature importance charts & ROC curves
+│   └── tables/              # Feature importance tables & threshold grid search
+├── src/
+│   └── train_model.py       # Main model training and evaluation script
+├── churn_model.ipynb        # Jupyter notebook version of the training workflow
+├── error_analysis.md        # Detailed model error analysis & feature gaps
+├── metrics.json             # Model performance metrics (accuracy, precision, recall, etc.)
+├── model.pkl                # Trained model binary artifact (serialized classifier)
+├── model_card.md            # Model Card documentation (biases, specs, intended use)
+├── README.md                # Project documentation and developer info
+└── requirements.txt         # Python dependencies
+```
+
 ## How to run
 
 ```bash
